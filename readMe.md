@@ -82,11 +82,21 @@ reports/figures/actual_vs_predicted_solar.png
 
 Install dependencies:
 
+```bash
 pip install -r requirements.txt
+```
 
-Run the training:
+Download and prepare the data:
 
+```bash
+python src/load_data.py
+```
+
+Train the model and generate results:
+
+```bash
 python src/train_model.py
+```
 
 ---
 
